@@ -54,11 +54,11 @@
 ### Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [AI 에이전트로 레거시 산업 시스템 서버를 옮겼다](https://sonsh.dev/posts/ai-agent-legacy-server-migration/)
-- [문서 없는 산업용 프로토콜을 AI로 역공학했다](https://sonsh.dev/posts/ai-legacy-protocol-gateway/)
-- [혼자서 크로스보더 커머스를 만든 방법 — worktree와 PR](https://sonsh.dev/posts/claude-code-worktree-commerce/)
-- [OpenClaw가 내 삶을 바꿨다](https://sonsh.dev/posts/life-changed-by-ai-agent/)
-- [AI 비서에게 개발을 시켜봤다 - OpenClaw 실사용기](https://sonsh.dev/posts/openclaw-ai-assistant/)<!-- BLOG-POST-LIST:END -->
+- [구현은 싼 모델, 검증은 비싼 모델](https://sonsh.dev/posts/cheap-model-builds-expensive-verifies/)
+- [한글 글꼴 하나 바꿨더니 전 화면이 502](https://sonsh.dev/posts/korean-font-502/)
+- [석 달 만에 접은 게임 기록 서비스](https://sonsh.dev/posts/game-log-service-shutdown/)
+- [하루에 ‘1주차’ 기준을 네 번 바꿨다](https://sonsh.dev/posts/what-is-week-one/)
+- [디스코드 봇의 3초 제한과 싸우기](https://sonsh.dev/posts/discord-bot-3-seconds/)<!-- BLOG-POST-LIST:END -->
 
 > More at **[sonsh.dev](https://sonsh.dev)**
 
