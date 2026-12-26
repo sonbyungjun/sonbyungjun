@@ -54,11 +54,11 @@
 ### Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [10월에는 통과하던 테스트가 11월부터 깨졌다](https://sonsh.dev/posts/vitest-two-clocks/)
+- [AI에게 화면은 맡기고, 재고 숫자는 서버가 채웠다](https://sonsh.dev/posts/ai-stock-card/)
+- [합계를 보여 줬더니 잘못 만든 프로그램이 됐다](https://sonsh.dev/posts/dont-sum-different-units/)
 - [구현은 싼 모델, 검증은 비싼 모델](https://sonsh.dev/posts/cheap-model-builds-expensive-verifies/)
-- [한글 글꼴 하나 바꿨더니 전 화면이 502](https://sonsh.dev/posts/korean-font-502/)
-- [석 달 만에 접은 게임 기록 서비스](https://sonsh.dev/posts/game-log-service-shutdown/)
-- [하루에 ‘1주차’ 기준을 네 번 바꿨다](https://sonsh.dev/posts/what-is-week-one/)
-- [디스코드 봇의 3초 제한과 싸우기](https://sonsh.dev/posts/discord-bot-3-seconds/)<!-- BLOG-POST-LIST:END -->
+- [한글 글꼴 하나 바꿨더니 전 화면이 502](https://sonsh.dev/posts/korean-font-502/)<!-- BLOG-POST-LIST:END -->
 
 > More at **[sonsh.dev](https://sonsh.dev)**
 
