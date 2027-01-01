@@ -54,11 +54,11 @@
 ### Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [2026년 회고 — 많이 만들었는데, 남은 게 없다고 생각했다](https://sonsh.dev/posts/2026-retrospective/)
 - [10월에는 통과하던 테스트가 11월부터 깨졌다](https://sonsh.dev/posts/vitest-two-clocks/)
 - [AI에게 화면은 맡기고, 재고 숫자는 서버가 채웠다](https://sonsh.dev/posts/ai-stock-card/)
 - [합계를 보여 줬더니 잘못 만든 프로그램이 됐다](https://sonsh.dev/posts/dont-sum-different-units/)
-- [구현은 싼 모델, 검증은 비싼 모델](https://sonsh.dev/posts/cheap-model-builds-expensive-verifies/)
-- [한글 글꼴 하나 바꿨더니 전 화면이 502](https://sonsh.dev/posts/korean-font-502/)<!-- BLOG-POST-LIST:END -->
+- [구현은 싼 모델, 검증은 비싼 모델](https://sonsh.dev/posts/cheap-model-builds-expensive-verifies/)<!-- BLOG-POST-LIST:END -->
 
 > More at **[sonsh.dev](https://sonsh.dev)**
 
